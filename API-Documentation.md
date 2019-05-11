@@ -4,7 +4,7 @@ The fact that you're here implies that you're looking for the search API documen
 
 Let's begin!
 
-So, we basically have two API right now.
+So, we basically have two APIs right now.
 
 #### 1. Search papers by category:
 
