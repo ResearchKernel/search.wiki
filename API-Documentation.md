@@ -14,7 +14,8 @@ This API provides the support to list papers by `start_date`, `end_date`, `categ
 GET /papers/search
 ```
 Examples:
-* 
+
+1. Get papers based on primary category. 
 ***
 ```
 GET http://localhost:8000/papers/search?start_date=01/01/2016
